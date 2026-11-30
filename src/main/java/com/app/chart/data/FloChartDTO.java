@@ -24,15 +24,6 @@ public class FloChartDTO {
     private FloChartType chartType;
     private Timestamp crawledAt;
 
-    /*public static FloChartDTO fromEntity(FloChart chart) {
-        return new FloChartDTO(
-                chart.getTitle(),
-                chart.getArtist(),
-                chart.getAlbum(),
-                chart.getRank()
-        );
-    }*/
-
     public static FloChartDTO fromEntity(FloChart chart) {
         return new FloChartDTO(
                 chart.getId(),

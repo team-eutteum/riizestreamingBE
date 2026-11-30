@@ -24,15 +24,6 @@ public class GenieChartDTO {
     private GenieChartType chartType;
     private Timestamp crawledAt;
 
-    /*public static GenieChartDTO fromEntity(GenieChart chart) {
-        return new GenieChartDTO(
-                chart.getTitle(),
-                chart.getArtist(),
-                chart.getAlbum(),
-                chart.getRank()
-        );
-    }*/
-
     public static GenieChartDTO fromEntity(GenieChart chart) {
         return new GenieChartDTO(
                 chart.getId(),

@@ -25,15 +25,6 @@ public class MelonChartDTO {
     private MelonChartType chartType;
     private Timestamp crawledAt;
 
-    /*public static MelonChartDTO fromEntity(MelonChart chart) {
-        return new MelonChartDTO(
-                chart.getTitle(),
-                chart.getArtist(),
-                chart.getAlbum(),
-                chart.getRank()
-        );
-    }*/
-
     public static MelonChartDTO fromEntity(MelonChart chart) {
         return new MelonChartDTO(
                 chart.getId(),
