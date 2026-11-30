@@ -39,7 +39,7 @@ public class BugsChart {
     @Column(nullable = false)
     private Integer rank;
 
-    @Column
+    @Column(name = "`change`")
     private String change;
 
     @Column(name = "chart_type", nullable = false)
