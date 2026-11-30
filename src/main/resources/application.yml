@@ -30,3 +30,16 @@ logging:
   level:
     com.app: INFO
     com.jpa: INFO
+
+
+---
+# 운영(server) 환경에서는 Swagger 비활성화
+spring:
+  config:
+    activate:
+      on-profile: server
+springdoc:
+  api-docs:
+    enabled: false
+  swagger-ui:
+    enabled: false
